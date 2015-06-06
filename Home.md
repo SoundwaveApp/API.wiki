@@ -27,7 +27,7 @@ Top charts for the past 4 weeks.
 
 ### Scrobble stream
 A websocket based firehose of all incoming scrobbles to Soundwave.
-To use, subscribe to `ws://soundwave.herokuapp.com/`
+To use, subscribe to `ws://soundwave.herokuapp.com/websocket-firehose`
 
 ## Questions?
 Get in touch with Hugh! @hughrawlinson just about everywhere, @raw on the MHD slack, and sitting at the table nearest the door.
