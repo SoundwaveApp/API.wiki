@@ -38,7 +38,7 @@ To use, subscribe to
 ### User Feed
 The list of the songs that a user has listened to.
 
-`http://soundwaveapi.herokuapp.com/v1/timeline/[email]?authkey=[thekeyhughgaveyou]`
+`http://soundwaveapi.herokuapp.com/v1/userfeed/[email]?authkey=[thekeyhughgaveyou]`
 
 ## Questions?
 Get in touch with Hugh! @hughrawlinson just about everywhere, @raw on the MHD slack, and sitting at the table nearest the door.
